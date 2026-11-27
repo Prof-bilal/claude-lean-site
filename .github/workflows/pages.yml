@@ -26,7 +26,7 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
-          BASE_PATH: /claude-lean
+          BASE_PATH: /claude-lean-site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out
